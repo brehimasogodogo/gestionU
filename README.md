@@ -45,4 +45,3 @@ git commit -m "Mise à jour de gestionU"
 git push
 ```
 
-Remplace `VOTRE-PSEUDO` par ton nom d'utilisateur GitHub. Crée d'abord un dépôt vide nommé `gestionU` sur GitHub.
